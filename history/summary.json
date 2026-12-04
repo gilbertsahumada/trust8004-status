@@ -12,8 +12,8 @@
     "uptimeYear": "100.00%",
     "time": 1084,
     "timeDay": 30701,
-    "timeWeek": 4754,
-    "timeMonth": 2657,
+    "timeWeek": 5497,
+    "timeMonth": 2732,
     "timeYear": 1084,
     "dailyMinutesDown": {}
   },
@@ -30,7 +30,7 @@
     "uptimeYear": "100.00%",
     "time": 360,
     "timeDay": 186,
-    "timeWeek": 264,
+    "timeWeek": 282,
     "timeMonth": 384,
     "timeYear": 360,
     "dailyMinutesDown": {}
@@ -48,8 +48,8 @@
     "uptimeYear": "100.00%",
     "time": 287,
     "timeDay": 140,
-    "timeWeek": 281,
-    "timeMonth": 264,
+    "timeWeek": 255,
+    "timeMonth": 266,
     "timeYear": 287,
     "dailyMinutesDown": {}
   },
@@ -58,20 +58,21 @@
     "url": "https://trust8004.xyz/api/v2/agents?limit=1",
     "icon": "https://icons.duckduckgo.com/ip3/trust8004.xyz.ico",
     "slug": "public-api",
-    "status": "down",
-    "uptime": "99.47%",
-    "uptimeDay": "81.53%",
-    "uptimeWeek": "92.43%",
-    "uptimeMonth": "98.26%",
-    "uptimeYear": "99.47%",
-    "time": 18961,
-    "timeDay": 50988,
-    "timeWeek": 41353,
-    "timeMonth": 37973,
-    "timeYear": 18961,
+    "status": "up",
+    "uptime": "99.02%",
+    "uptimeDay": "35.90%",
+    "uptimeWeek": "85.91%",
+    "uptimeMonth": "96.76%",
+    "uptimeYear": "99.02%",
+    "time": 19121,
+    "timeDay": 45981,
+    "timeWeek": 41528,
+    "timeMonth": 38373,
+    "timeYear": 19121,
     "dailyMinutesDown": {
       "2026-11-30": 497,
-      "2026-12-03": 266
+      "2026-12-04": 587,
+      "2026-12-03": 336
     }
   }
 ]
