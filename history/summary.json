@@ -4,70 +4,76 @@
     "url": "https://trust8004.xyz",
     "icon": "https://icons.duckduckgo.com/ip3/trust8004.xyz.ico",
     "slug": "website",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 975,
     "timeDay": 544,
     "timeWeek": 918,
-    "timeMonth": 1488,
+    "timeMonth": 1519,
     "timeYear": 975,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-29": 1
+    }
   },
   {
     "name": "API Health",
     "url": "https://trust8004.xyz/api/health",
     "icon": "https://icons.duckduckgo.com/ip3/trust8004.xyz.ico",
     "slug": "api-health",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 342,
     "timeDay": 152,
     "timeWeek": 297,
-    "timeMonth": 270,
+    "timeMonth": 265,
     "timeYear": 342,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-29": 1
+    }
   },
   {
     "name": "Paid API (x402)",
     "url": "https://trust8004.xyz/openapi.json",
     "icon": "https://icons.duckduckgo.com/ip3/trust8004.xyz.ico",
     "slug": "paid-api-x402",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 280,
     "timeDay": 318,
     "timeWeek": 311,
-    "timeMonth": 253,
+    "timeMonth": 247,
     "timeYear": 280,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-29": 0
+    }
   },
   {
     "name": "Public API",
     "url": "https://trust8004.xyz/api/v2/agents?limit=1",
     "icon": "https://icons.duckduckgo.com/ip3/trust8004.xyz.ico",
     "slug": "public-api",
-    "status": "up",
-    "uptime": "98.48%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "98.49%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "93.76%",
-    "uptimeYear": "98.48%",
+    "uptimeYear": "98.49%",
     "time": 18676,
     "timeDay": 439,
     "timeWeek": 235,
-    "timeMonth": 22847,
+    "timeMonth": 22204,
     "timeYear": 18676,
     "dailyMinutesDown": {
       "2026-11-30": 497,
@@ -75,7 +81,8 @@
       "2026-12-03": 336,
       "2026-12-05": 533,
       "2026-12-08": 277,
-      "2026-12-07": 505
+      "2026-12-07": 505,
+      "2026-12-29": 0
     }
   }
 ]
