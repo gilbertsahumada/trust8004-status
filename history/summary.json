@@ -6,15 +6,15 @@
     "slug": "website",
     "status": "up",
     "uptime": "99.77%",
-    "uptimeDay": "70.76%",
+    "uptimeDay": "85.09%",
     "uptimeWeek": "95.82%",
     "uptimeMonth": "99.04%",
     "uptimeYear": "99.77%",
-    "time": 969,
-    "timeDay": 242,
-    "timeWeek": 864,
-    "timeMonth": 1517,
-    "timeYear": 969,
+    "time": 964,
+    "timeDay": 240,
+    "timeWeek": 405,
+    "timeMonth": 1506,
+    "timeYear": 964,
     "dailyMinutesDown": {
       "2026-12-29": 421
     }
@@ -25,18 +25,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/trust8004.xyz.ico",
     "slug": "api-health",
     "status": "down",
-    "uptime": "99.77%",
-    "uptimeDay": "70.72%",
-    "uptimeWeek": "95.82%",
-    "uptimeMonth": "99.04%",
-    "uptimeYear": "99.77%",
-    "time": 342,
-    "timeDay": 0,
-    "timeWeek": 274,
-    "timeMonth": 268,
-    "timeYear": 342,
+    "uptime": "99.10%",
+    "uptimeDay": "0.00%",
+    "uptimeWeek": "83.67%",
+    "uptimeMonth": "96.24%",
+    "uptimeYear": "99.10%",
+    "time": 341,
+    "timeDay": 231,
+    "timeWeek": 239,
+    "timeMonth": 264,
+    "timeYear": 341,
     "dailyMinutesDown": {
-      "2026-12-29": 422
+      "2026-12-30": 249,
+      "2026-12-29": 1397
     }
   },
   {
@@ -45,18 +46,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/trust8004.xyz.ico",
     "slug": "paid-api-x402",
     "status": "down",
-    "uptime": "99.77%",
-    "uptimeDay": "70.74%",
-    "uptimeWeek": "95.82%",
-    "uptimeMonth": "99.04%",
-    "uptimeYear": "99.77%",
+    "uptime": "99.10%",
+    "uptimeDay": "0.00%",
+    "uptimeWeek": "83.67%",
+    "uptimeMonth": "96.24%",
+    "uptimeYear": "99.10%",
     "time": 280,
-    "timeDay": 0,
-    "timeWeek": 287,
-    "timeMonth": 251,
+    "timeDay": 243,
+    "timeWeek": 304,
+    "timeMonth": 253,
     "timeYear": 280,
     "dailyMinutesDown": {
-      "2026-12-29": 421
+      "2026-12-30": 249,
+      "2026-12-29": 1397
     }
   },
   {
@@ -65,16 +67,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/trust8004.xyz.ico",
     "slug": "public-api",
     "status": "down",
-    "uptime": "98.26%",
-    "uptimeDay": "70.76%",
-    "uptimeWeek": "95.82%",
-    "uptimeMonth": "92.79%",
-    "uptimeYear": "98.26%",
-    "time": 18676,
-    "timeDay": 0,
-    "timeWeek": 243,
-    "timeMonth": 22261,
-    "timeYear": 18676,
+    "uptime": "97.60%",
+    "uptimeDay": "0.00%",
+    "uptimeWeek": "83.67%",
+    "uptimeMonth": "90.01%",
+    "uptimeYear": "97.60%",
+    "time": 18541,
+    "timeDay": 239,
+    "timeWeek": 261,
+    "timeMonth": 20982,
+    "timeYear": 18541,
     "dailyMinutesDown": {
       "2026-11-30": 497,
       "2026-12-04": 587,
@@ -82,7 +84,8 @@
       "2026-12-05": 533,
       "2026-12-08": 277,
       "2026-12-07": 505,
-      "2026-12-29": 421
+      "2026-12-30": 249,
+      "2026-12-29": 1396
     }
   }
 ]
